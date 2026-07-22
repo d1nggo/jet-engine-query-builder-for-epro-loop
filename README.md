@@ -1,9 +1,9 @@
 # JetEngine Query Builder & Elementor Pro Loop
 
-Allow to use Posts Queries from JetEngine Query Builder with Elementor Pro Loop
+Allow to use Posts Queries and post-based Relations Queries from JetEngine Query Builder with Elementor Pro Loop
 
 ### Important Note
-At the moment plugin works only with Posts queries from Query Builder
+The plugin works with Posts queries and Relations Query items that return posts. Relations that return terms, users, or other object types are not supported by Elementor Pro Loop and will intentionally return no posts.
 
 ### How to use
 
